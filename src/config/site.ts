@@ -5,31 +5,38 @@ export const siteConfig = {
   description: "Make beautiful websites regardless of your design experience.",
   navItems: [
     {
-      label: "خانه",
+      label: "Home",
       href: "/",
     },
     {
-      label: "درباره ما",
-      href: "/About",
+      label: "Skills",
+      href: "/skills",
+    },
+    {
+      label: "Projects",
+      href: "/projects",
+    },
+    {
+      label: "Resume",
+      href: "/resume",
     },
   ],
   navMenuItems: [
     {
-      label: "داشبورد",
-      href: "/dashboard",
+      label: "Home",
+      href: "/",
     },
     {
-      label: "پروفایل",
-      href: "/profile",
-    },
-
-    {
-      label: "تنظیمات",
-      href: "/settings",
+      label: "Skills",
+      href: "/skills",
     },
     {
-      label: "خروج",
-      href: "/logout",
+      label: "Projects",
+      href: "/projects",
+    },
+    {
+      label: "Resume",
+      href: "/resume",
     },
   ],
 };

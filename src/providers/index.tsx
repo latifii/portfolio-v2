@@ -6,7 +6,8 @@ import ThemeProvider from "./theme-provider";
 const Providers = ({ children }: { children: React.ReactNode }) => {
   return (
     <ThemeProvider themeProps={{ attribute: "class", defaultTheme: "dark" }}>
-      <NextFontProvider>{children}</NextFontProvider>
+      {/* <NextFontProvider>{children}</NextFontProvider> */}
+      {children}
     </ThemeProvider>
   );
 };
